@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Focus List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <p class="eyebrow">Daily Productivity</p>
+      <h1>Focus List</h1>
+      <p class="subtitle">Capture an intention, work steadily, and celebrate wins.</p>
+    </header>
+
+    <section class="todo-creator">
+      <form id="task-form">
+        <div class="field-group">
+          <label for="task-input">New task</label>
+          <input id="task-input" placeholder="Add a task, e.g., Finish the write-up" />
+        </div>
+        <div class="field-group">
+          <label for="deadline-input">Due date</label>
+          <input id="deadline-input" type="date" />
+        </div>
+        <button type="submit">Add to list</button>
+      </form>
+      <div class="creator-footer">
+        <span>Tip: keep it actionable and finite.</span>
+        <span id="task-count">0 tasks</span>
+      </div>
+    </section>
+
+    <section class="filters">
+      <button data-filter="all" class="active">All</button>
+      <button data-filter="active">Active</button>
+      <button data-filter="done">Completed</button>
+      <div class="stats">
+        <span id="active-count">0 active</span>
+        <span id="done-count">0 done</span>
+      </div>
+    </section>
+
+    <section class="task-grid">
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
